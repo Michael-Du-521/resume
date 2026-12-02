@@ -9,6 +9,7 @@ body.social-page {
   --ink: var(--site-ink);
   --paper: #fff;
   margin: 0;
+  padding: 0;
   min-height: 100vh;
   color: var(--site-ink);
   background: var(--paper);
