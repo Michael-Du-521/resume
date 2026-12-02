@@ -32,6 +32,8 @@ body.social-page {
 
 @media (max-width: 575.98px) {
   .social-header { align-items: flex-start; flex-direction: column; }
+  .social-grid { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .social-card { width: min(100%, 22rem); }
 }
 
 /* XDINTECH website proposal, black and white, V1.1 */
